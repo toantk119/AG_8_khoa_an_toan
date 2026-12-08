@@ -1,0 +1,18 @@
+.codebase_memory/
+*.sqlite
+*.sqlite-journal
+.harness_cache/
+*.tmp
+tools/harness/__pycache__/
+__pycache__/
+
+# === Context Offloading (Symbolic Task Canvas — Short-term) ===
+# Log thô bị xả tải từ các lệnh terminal dài, không được commit
+scratch/refs/
+scratch/*.log
+
+# === Crash Recovery & Planning Quarantine Flags ===
+.slice_journal
+.planning_quarantine
+.owner_approved
+.prove_it_red

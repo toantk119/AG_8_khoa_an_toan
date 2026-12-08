@@ -1,0 +1,4 @@
+{
+  "name": "unified-delivery-governance",
+  "description": "Khung quản trị phân lát dự án, kiểm soát vùng ảnh hưởng (Blast Radius) và lưới an toàn kiểm thử tự động (Regression Safety)."
+}
